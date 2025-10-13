@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rag cms</title>
+  <%= csrf_meta_tags %>
+  <%= csp_meta_tag %>
+
+  <%= yield :head %>
+
+  <%= stylesheet_link_tag    "rag_cms/application", media: "all" %>
+</head>
+<body>
+
+<%= yield %>
+
+</body>
+</html>
